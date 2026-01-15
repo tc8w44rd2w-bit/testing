@@ -37,7 +37,6 @@
 
 </body>
 </html>
-style.css
 body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   background: #ffffff;
